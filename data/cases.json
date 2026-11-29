@@ -4,12 +4,12 @@
       "slug": "concessionarias",
       "featured": true,
       "meta": "Setor automotivo · Produto B2B",
-      "title": "Concessionárias · Menos sistemas, mais tempo para vender",
-      "summary": "Uma plataforma única, com duas condições difíceis de conciliar: ser mais simples que tudo o que ia substituir e custar pouco para rodar.",
+      "title": "Concessionárias · De 20 para 5 minutos por veículo anunciado",
+      "summary": "Um discovery que trocou a ideia de CRM por um hub de anúncios e cortou 75% do tempo para anunciar um veículo no teste com usuários.",
       "bullets": [
-        "Mapeei a jornada da concessionária, do cadastro do veículo ao atendimento, e transformei as dores em escopo priorizado",
-        "Defini um produto modular sobre a infraestrutura existente, reduzindo custo de licenças e dependência de fornecedores",
-        "Entreguei um produto validado com usuários e com custo de implementação estimado, base para precificação e lançamento"
+        "Mudei a direção do produto com evidência de campo: o gargalo não era organizar estoque, era anunciar o mesmo carro em 3 ou mais portais",
+        "Alinhei diretoria e time em torno da nova tese e priorizei o escopo pelo tempo recuperado por veículo",
+        "Validei o protótipo com 6 usuários: cadastrar e anunciar caiu de 20 para 5 minutos, a R$ 0,25 por consulta de placa"
       ],
       "coverEmbed": "/motion/concessionaria-motion.html?embed",
       "gallery": [
@@ -26,16 +26,15 @@
           "alt": ""
         }
       ],
-      "intro": "Concessionária vive de vender carro, mas o time muda o tempo todo e ninguém tem folga na agenda para treinar quem chega. Mesmo assim, cadastrar um veículo ou atualizar um anúncio passava por diversos sistemas, cada um com seu login e seu jeito de funcionar. As equipes digitavam a mesma informação em todos eles, todo dia.\n\nEntrei como PM para descobrir se isso cabia num produto só, antes de a empresa colocar dinheiro em desenvolvimento. Visitei duas concessionárias, ouvi dois donos, três gestores e parte das equipes que operam o dia a dia, e montei o escopo contra o custo de operar cada integração. O projeto fechou com protótipo navegável validado em teste de usabilidade, custo de construção estimado e documentação pronta para o time construir.",
+      "intro": "Para anunciar um veículo, a equipe da concessionária cadastrava os dados num sistema e repetia tudo em pelo menos três portais, cerca de 5 minutos em cada etapa, 20 minutos por carro. A cada mudança de preço ou status, o trabalho recomeçava.\n\nA empresa contratante queria um produto por assinatura para o setor e imaginava um CRM. Como PM, conduzi o discovery, mostrei com dados que a oportunidade estava em outro lugar e entreguei um protótipo validado e a documentação para a decisão de investimento.",
       "sections": [
         {
           "id": "visao-geral",
           "title": "Visão geral",
           "paragraphs": [
-            "A empresa é uma software house que queria abrir uma frente de receita recorrente no setor automotivo. Meu trabalho era responder se isso se pagava e colocar a resposta de pé em protótipo, antes de alguém escrever a primeira linha de código.",
-            "A oportunidade estava na soma de perdas pequenas. Estoque, anúncios e atendimento viviam em sistemas que não trocavam dados, então a equipe digitava a mesma informação várias vezes por dia e atualizava o mesmo anúncio à mão em cada portal. Isso é custo operacional na conta da concessionária, e é o que uma plataforma única apaga.",
-            "Duas restrições mandaram no projeto do começo ao fim. O produto tinha que ser mais fácil que todas as ferramentas que substituía, senão ninguém trocaria. E tinha que ser barato de operar, porque integração e armazenamento crescem junto com o uso.",
-            "O projeto terminou com quatro frentes priorizadas, protótipo navegável validado com usuários reais e custo de construção estimado em cima dele. A diretoria saiu com uma decisão de investimento apoiada em número. O que esse trabalho ainda não prova é adoção. Enquanto o produto não rodar numa concessionária de verdade, a tese continua sendo hipótese, só que uma hipótese cara de ignorar."
+            "O pedido inicial era um CRM para organizar estoque e contatos. O campo mostrou que isso ajudava o gestor, mas não tirava trabalho de ninguém. O tempo se perdia na publicação repetida do mesmo anúncio.",
+            "Redirecionei o produto para um hub de anúncios: cadastrar uma vez, puxar os dados pela placa e publicar em todos os portais de uma só vez. No teste com 6 usuários, o tempo para cadastrar e anunciar caiu de 20 para 5 minutos.",
+            "O projeto está com o contratante para decisão. Falta o orçamento do time de desenvolvimento, que define a mensalidade. A adoção em operação real ainda não está provada."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793731405331-c6b310.png",
@@ -46,10 +45,9 @@
           "id": "contexto-do-negocio",
           "title": "Contexto do negócio",
           "paragraphs": [
-            "Quem compra não é quem usa, e os dois precisavam ser convencidos de coisas diferentes. A assinatura é decidida pelo dono ou pelo gerente, que olha custo mensal e quer ver número caindo em outro lugar. Quem abre o sistema todo dia é o vendedor e a pessoa do cadastro, que não escolheram nada e largam a ferramenta na primeira semana se ela atrapalhar. Produto por assinatura morre se agradar só o primeiro.",
-            "O perfil de quem usa fechava pouco com software corporativo tradicional. Equipe que gira rápido, rotina sem brecha para treinamento e familiaridade digital bem desigual. Isso colocou um teto na complexidade aceitável antes de existir qualquer tela.",
-            "Do lado da empresa, a vantagem não era tecnológica. Era conhecer a operação de perto e já ter infraestrutura rodando que o produto podia aproveitar. [1]",
-            "A decisão que eu precisava destravar era de alocação de capital. A empresa não escolhia entre duas soluções, escolhia entre investir num produto novo ou seguir tocando o que já dava dinheiro. Meu papel foi reduzir essa escolha a um número defensável: quanto custa construir, quanto custa manter por cliente e a partir de qual mensalidade a conta vira."
+            "Quem compra não é quem usa. O dono decide a assinatura olhando o custo mensal. O vendedor e a pessoa do cadastro usam todo dia e abandonam a ferramenta se ela atrapalhar. O produto precisava convencer os dois.",
+            "A equipe troca de gente o tempo todo e não tem tempo para treinamento. Isso virou regra de produto: o que exigisse treinamento ficava fora.",
+            "A concessionária não usava nenhum integrador de anúncios. A alternativa real ao produto era o trabalho manual, pago com hora de vendedor."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793733276755-df0130.jpg",
@@ -60,9 +58,8 @@
           "id": "pesquisa-e-descoberta",
           "title": "Pesquisa e descoberta",
           "paragraphs": [
-            "Fui às concessionárias em vez de mandar formulário. Conversei com dois donos e três gestores, que me deram a versão oficial do processo, e acompanhei parte das equipes trabalhando, que me deu a versão real. As duas nunca batem. O que o gestor descreve é o que deveria acontecer; o que acontece está no atalho que o vendedor inventou para dar conta do dia.",
-            "Mapeei a jornada inteira, do cadastro do veículo ao atendimento do cliente, marcando onde o tempo se perdia e quais sistemas não trocavam dados. Esse mapa substituiu a lista de pedidos como base de priorização. Funcionalidade pedida diz o que a pessoa imagina que resolve o problema dela. Tempo perdido diz onde o problema está.",
-            "O campo corrigiu minha hipótese inicial. Eu tinha entrado achando que a dor central era organizar estoque e contatos, que é o que um CRM ou um ERP resolveria. Não era. O gargalo estava em anunciar o mesmo veículo em várias plataformas, uma por uma, e refazer tudo a cada alteração de preço ou de status. Organizar estoque melhorava a vida de quem administra. Publicar anúncio de uma vez só devolvia hora de trabalho para quem vende. Com isso, o hub de anúncios virou o centro do produto e a gestão de estoque e contatos desceu na ordem, mesmo sendo o tipo de funcionalidade que todo mundo espera ver primeiro numa plataforma dessas."
+            "Visitei duas concessionárias, entrevistei dois donos e três gestores e acompanhei as equipes no dia a dia. Os gestores descreveram o processo oficial; a observação mostrou o processo real.",
+            "Mapeei a jornada do cadastro ao atendimento e medi onde o tempo ia embora: um sistema interno e pelo menos três portais sem integração, cerca de 5 minutos em cada um, 20 minutos por veículo, repetidos a cada alteração de preço ou status."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793733346957-0569bd.png",
@@ -73,20 +70,19 @@
           "id": "decisoes-chave",
           "title": "Decisões-chave",
           "paragraphs": [
-            "Entraram quatro frentes, todas escolhidas por tempo recuperado: hub para publicar e editar anúncios em vários portais de uma vez, cadastro de veículo com preenchimento otimizado, consulta automática a bases públicas de dados e restrições, e um agente virtual para primeiro contato e agendamento.",
-            "A regra de corte foi a simplicidade. Qualquer coisa que exigisse treinamento para ser usada perdia a disputa, por mais valor que prometesse, porque o produto já nascia competindo com a inércia de uma equipe que troca de gente toda hora.",
-            "A segunda regra veio da margem. Consulta a base pública se paga por chamada, e foto de carro ocupa armazenamento, sendo que concessionária fotografa o dia inteiro. São custos que sobem junto com o uso: quanto mais o cliente usa, mais caro ele fica para a empresa. Tratei os dois como decisão de preço e não como detalhe técnico, porque eram eles que definiam qual mensalidade o produto podia cobrar e ainda fechar a conta.",
-            "Por isso desenhei a plataforma em módulos sobre a infraestrutura que a empresa já operava. A escolha cortou licença de fornecedor, tirou dependência de terceiros do caminho crítico e deixou a concessionária entrar por um módulo só, o que baixa a barreira de venda."
+            "Trocar a tese de CRM por hub de anúncios. Foi a decisão mais difícil, porque a diretoria já tinha uma visão de produto. Levei o mapa da jornada com os tempos medidos e mostrei que estoque e contatos eram o que as pessoas pediam, mas os anúncios eram onde o tempo se perdia. A direção mudou e o CRM desceu na prioridade.",
+            "Priorizar por tempo recuperado. Entraram três frentes: o hub para publicar e editar em vários portais de uma vez, o cadastro com dados puxados pela placa e a consulta automática a bases públicas de dados e restrições do veículo.",
+            "Tratar custo variável como decisão de preço. A consulta por placa custa cerca de R$ 0,25 e as fotos ocupam armazenamento. Os dois crescem com o uso, então entraram na conta desde o início como insumo para a mensalidade.",
+            "Montar a plataforma em módulos sobre a infraestrutura que a empresa já operava. Isso reduz o custo de licenças e deixa a concessionária começar por um módulo só."
           ]
         },
         {
           "id": "o-que-foi-entregue",
           "title": "O que foi entregue",
           "paragraphs": [
-            "Construí no Figma o protótipo navegável da plataforma inteira em vez de parar na especificação. Foi ele que permitiu testar fluxo com quem ia usar, em vez de perguntar o que as pessoas achariam de uma ideia.",
-            "O teste de usabilidade mudou o produto. O cadastro de veículo, que eu tinha desenhado como formulário enxuto, ainda era lento demais para quem faz isso dezenas de vezes por semana. Reescrevemos o fluxo e passamos a puxar os dados do veículo por integração de API a partir da placa, com a pessoa revisando em vez de digitando. Isso trocou trabalho manual por uma chamada paga, o que só fechou porque o custo por consulta já estava na conta da margem desde o começo.",
-            "O protótipo também foi o que tornou a estimativa confiável. Orçamento feito em cima de documento é chute; feito em cima de fluxo definido, fecha. A empresa saiu com o custo de construção levantado e com a base para precificar a assinatura.",
-            "Os fluxos foram desenhados para que alguém com pouca familiaridade digital executasse a tarefa sem treinamento longo, e o processo ficou documentado para suporte e onboarding, que é onde esse tipo de produto costuma sangrar depois do lançamento."
+            "Um protótipo navegável da plataforma no Figma, testado com 6 usuários. O teste mudou o cadastro: o formulário enxuto ainda era lento, então passamos a puxar os dados pela placa, com a pessoa revisando em vez de digitar.",
+            "O resultado no teste: de 20 para 5 minutos para cadastrar e anunciar um veículo.",
+            "A documentação de fluxos e regras para o time de desenvolvimento orçar e construir, e para suporte e onboarding."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793733385677-059f99.png",
@@ -94,12 +90,19 @@
           }
         },
         {
+          "id": "proximos-passos",
+          "title": "Próximos passos",
+          "paragraphs": [
+            "Com o orçamento do time de desenvolvimento, fechar a mensalidade mínima: custo de construção, custo por cliente (consultas e armazenamento) e margem.",
+            "No piloto, medir o sucesso pelo tempo médio do cadastro à publicação, pela % de anúncios publicados pelo hub e pelo uso semanal por vendedor. Como guardrail, acompanhar o custo de consultas e armazenamento por concessionária no mês."
+          ]
+        },
+        {
           "id": "aprendizados",
           "title": "Aprendizados",
           "paragraphs": [
-            "A dor que as pessoas descrevem não é a dor que custa mais caro. Estoque e contatos eram o que apareciam na conversa; anunciar em vários portais era onde o tempo ia embora. Se eu tivesse priorizado pelo que foi pedido, teria construído um produto correto e irrelevante.",
-            "Custo de infraestrutura é decisão de produto, não consequência dela. Se tivesse entrado na conversa depois do escopo definido, eu teria desenhado um produto que não fechava no preço que o mercado paga.",
-            "O que eu faria diferente: o protótipo foi feito no Figma, e hoje eu o faria em código. Teria chegado mais rápido no mesmo resultado, teria dado ao time de engenharia uma base muito mais definida para orçar e construir, e as decisões de interface já nasceriam testadas contra a realidade técnica em vez de validadas só com usuário."
+            "Funcionalidade pedida não é dor medida. Se eu tivesse priorizado pelo que foi pedido, teria construído um CRM de que ninguém precisava.",
+            "Hoje eu faria o protótipo em código, com IA. Chegaria mais rápido, testaria as decisões contra a realidade técnica e daria ao time uma base mais concreta para orçar."
           ]
         }
       ]
