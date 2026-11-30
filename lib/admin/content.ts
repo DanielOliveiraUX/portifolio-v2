@@ -103,6 +103,9 @@ export function applyEdit(current: CaseData, body: unknown): CaseData {
     meta: cleanText(b.meta, LIMITS.short, "Linha de contexto"),
     title: cleanText(b.title, LIMITS.short, "Título"),
     summary: cleanText(b.summary, LIMITS.summary, "Resumo"),
+    // o editor ainda não tem campos de SEO: preserva o que estiver no arquivo
+    ...(current.seoTitle ? { seoTitle: current.seoTitle } : {}),
+    ...(current.seoDescription ? { seoDescription: current.seoDescription } : {}),
     bullets,
     ...(coverEmbed ? { coverEmbed } : {}),
     gallery,

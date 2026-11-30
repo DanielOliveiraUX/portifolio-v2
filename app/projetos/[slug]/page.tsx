@@ -23,7 +23,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const project = await getProject(slug);
   if (!project) return {};
-  return { title: project.title, description: project.summary };
+  const title = project.seoTitle || project.title;
+  const description = project.seoDescription || project.summary;
+  return { title, description, openGraph: { title, description, locale: "pt_BR", type: "article" } };
 }
 
 export default async function CasePage({ params }: Params) {

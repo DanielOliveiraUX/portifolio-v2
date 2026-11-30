@@ -16,6 +16,10 @@ export type CaseData = {
   meta: string;
   title: string;
   summary: string;
+  /** Título da aba e da prévia do link (Google, LinkedIn). Sem ele, usa o título do case. */
+  seoTitle?: string;
+  /** Descrição para Google e prévia do link. Sem ela, usa o resumo. */
+  seoDescription?: string;
   bullets: string[];
   /** Página HTML (em public/) exibida em iframe no lugar da capa do card na home. */
   coverEmbed?: string;

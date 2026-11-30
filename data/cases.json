@@ -4,12 +4,14 @@
       "slug": "concessionarias",
       "featured": true,
       "meta": "Setor automotivo · Produto B2B",
-      "title": "Concessionárias · O cliente pediu um CRM. O problema era outro.",
-      "summary": "O discovery mostrou que a equipe perdia tempo anunciando o mesmo carro em 3 portais. Mudei a direção do produto, e o protótipo validado com 6 usuários reduziu de 20 para 5 minutos o tempo de anunciar cada veículo.",
+      "title": "Concessionárias · O cliente pediu um CRM. A dor estava nos anúncios.",
+      "summary": "A pesquisa de campo mostrou que a equipe levava 20 minutos para anunciar cada carro. Coloquei um hub de anúncios no centro do CRM, e o protótipo validado com seis usuários reduziu esse tempo para 5 minutos.",
+      "seoTitle": "Product Manager · Hub de anúncios para concessionárias",
+      "seoDescription": "Discovery que colocou um hub de anúncios no centro de um CRM para concessionárias e reduziu de 20 para 5 minutos o tempo de anunciar cada veículo.",
       "bullets": [
-        "Mudei a direção do produto com evidência de campo: o gargalo não era organizar estoque, era anunciar o mesmo carro em 3 ou mais portais",
-        "Alinhei diretoria e time em torno da nova tese e priorizei o escopo pelo tempo recuperado por veículo",
-        "Validei o protótipo com 6 usuários: cadastrar e anunciar caiu de 20 para 5 minutos, a R$ 1,00 por consulta de placa"
+        "Mapeei a jornada em duas concessionárias e identifiquei que a gestão de anúncios era a etapa que mais consumia a equipe",
+        "Convenci a diretoria a manter o CRM com o hub de anúncios como função principal e priorizei o escopo pelo tempo devolvido à equipe",
+        "Validei o protótipo com usuários, reduzi de 20 para 5 minutos o tempo de anunciar cada veículo e entreguei ao contratante a base para decidir o investimento"
       ],
       "coverEmbed": "/motion/concessionaria-motion.html?embed",
       "gallery": [
