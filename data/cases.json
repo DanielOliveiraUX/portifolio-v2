@@ -9,7 +9,7 @@
       "bullets": [
         "Mudei a direção do produto com evidência de campo: o gargalo não era organizar estoque, era anunciar o mesmo carro em 3 ou mais portais",
         "Alinhei diretoria e time em torno da nova tese e priorizei o escopo pelo tempo recuperado por veículo",
-        "Validei o protótipo com 6 usuários: cadastrar e anunciar caiu de 20 para 5 minutos, a R$ 0,25 por consulta de placa"
+        "Validei o protótipo com 6 usuários: cadastrar e anunciar caiu de 20 para 5 minutos, a R$ 1,00 por consulta de placa"
       ],
       "coverEmbed": "/motion/concessionaria-motion.html?embed",
       "gallery": [
@@ -26,15 +26,17 @@
           "alt": ""
         }
       ],
-      "intro": "Para anunciar um veículo, a equipe da concessionária cadastrava os dados num sistema e repetia tudo em pelo menos três portais, cerca de 5 minutos em cada etapa, 20 minutos por carro. A cada mudança de preço ou status, o trabalho recomeçava.\n\nA empresa contratante queria um produto por assinatura para o setor e imaginava um CRM. Como PM, conduzi o discovery, mostrei com dados que a oportunidade estava em outro lugar e entreguei um protótipo validado e a documentação para a decisão de investimento.",
+      "intro": "Uma software house queria lançar um CRM por assinatura para concessionárias e me trouxe para entregar um produto validado. No caminho, a pesquisa de campo mostrou que a maior dor das equipes estava nos anúncios.",
       "sections": [
         {
           "id": "visao-geral",
           "title": "Visão geral",
           "paragraphs": [
-            "O pedido inicial era um CRM para organizar estoque e contatos. O campo mostrou que isso ajudava o gestor, mas não tirava trabalho de ninguém. O tempo se perdia na publicação repetida do mesmo anúncio.",
-            "Redirecionei o produto para um hub de anúncios: cadastrar uma vez, puxar os dados pela placa e publicar em todos os portais de uma só vez. No teste com 6 usuários, o tempo para cadastrar e anunciar caiu de 20 para 5 minutos.",
-            "O projeto está com o contratante para decisão. Falta o orçamento do time de desenvolvimento, que define a mensalidade. A adoção em operação real ainda não está provada."
+            "Este projeto chegou até mim por meio de uma empresa que queria lançar um CRM por assinatura para concessionárias, uma ferramenta para organizar estoque e contatos. Meu trabalho era entregar um produto validado e pronto para o time de desenvolvimento seguir adiante.",
+            "Entrevistando as pessoas que faziam esse trabalho dentro das concessionárias, ficou claro que organizar o estoque ajudava o gestor, mas não era onde a equipe perdia mais tempo.",
+            "A gestão dos anúncios era o que realmente consumia a equipe. Cada carro era cadastrado no sistema interno e depois em pelo menos três portais, um por um, em cerca de 20 minutos por veículo. A cada mudança de preço ou de disponibilidade, o processo recomeçava. Quando a atualização não acontecia, o anúncio ficava abandonado no portal, e o cliente chegava interessado num carro que já tinha sido vendido.",
+            "Levei esses números à diretoria e propus mudar a prioridade do produto. O CRM continuou, mas com o hub de anúncios como função principal. Com ele, a equipe cadastra o carro uma vez, puxa os dados pela placa e publica em todos os portais ao mesmo tempo. Estoque e contatos permaneceram no produto, agora como apoio a esse fluxo.",
+            "No teste com usuários, o tempo para anunciar cada veículo caiu de 20 para 5 minutos. Hoje o projeto está com o contratante, aguardando o orçamento do time de desenvolvimento, que vai definir o valor da mensalidade. Falta saber se essa economia se mantém na rotina real de uma concessionária."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793731405331-c6b310.png",
@@ -45,9 +47,9 @@
           "id": "contexto-do-negocio",
           "title": "Contexto do negócio",
           "paragraphs": [
-            "Quem compra não é quem usa. O dono decide a assinatura olhando o custo mensal. O vendedor e a pessoa do cadastro usam todo dia e abandonam a ferramenta se ela atrapalhar. O produto precisava convencer os dois.",
-            "A equipe troca de gente o tempo todo e não tem tempo para treinamento. Isso virou regra de produto: o que exigisse treinamento ficava fora.",
-            "A concessionária não usava nenhum integrador de anúncios. A alternativa real ao produto era o trabalho manual, pago com hora de vendedor."
+            "O contratante é uma software house que já atendia concessionárias com automação de WhatsApp e criação de sites. Com essa base de clientes e a infraestrutura que já operava, queria abrir uma fonte de receita recorrente no setor, e a aposta era um novo CRM por assinatura.",
+            "Segundo o contratante, as ferramentas disponíveis no mercado não eram intuitivas. Os funcionários passavam tanto tempo tentando entendê-las que acabavam abandonando boa parte dos recursos e usando apenas o essencial. Por isso, defini uma regra desde o início, e qualquer recurso que exigisse treinamento ficaria de fora.",
+            "O produto também precisava agradar duas pessoas com interesses diferentes. O dono da concessionária decidia a assinatura olhando o custo mensal. Já o vendedor, que usaria o sistema todos os dias, largaria a ferramenta na primeira semana se ela atrapalhasse a rotina."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793733276755-df0130.jpg",
@@ -58,8 +60,9 @@
           "id": "pesquisa-e-descoberta",
           "title": "Pesquisa e descoberta",
           "paragraphs": [
-            "Visitei duas concessionárias, entrevistei dois donos e três gestores e acompanhei as equipes no dia a dia. Os gestores descreveram o processo oficial; a observação mostrou o processo real.",
-            "Mapeei a jornada do cadastro ao atendimento e medi onde o tempo ia embora: um sistema interno e pelo menos três portais sem integração, cerca de 5 minutos em cada um, 20 minutos por veículo, repetidos a cada alteração de preço ou status."
+            "Comecei visitando duas concessionárias. Conversei com dois donos e três gestores, que me explicaram como o processo deveria funcionar, e passei um tempo acompanhando as equipes no dia a dia para ver como ele funcionava de fato. Nem sempre as duas versões batiam, e muitas vezes o trabalho real estava nos atalhos que os vendedores criavam para dar conta da rotina.",
+            "Com isso, mapeei a jornada do veículo, do cadastro ao atendimento do cliente, e medi quanto tempo cada etapa levava. A equipe cadastrava o carro no sistema interno e depois repetia o processo em pelo menos três portais, cerca de 5 minutos em cada um. Qualquer mudança de preço ou de disponibilidade exigia refazer tudo.",
+            "Esse mapa mudou a minha hipótese inicial. Entrei no projeto achando, como o contratante, que a dor principal era organizar estoque e contatos. Os números mostraram que a maior perda de tempo estava nos anúncios, justamente a etapa mais próxima da venda. A partir daí, passei a priorizar pelo tempo que cada funcionalidade devolvia à equipe, e não pela lista de pedidos que ouvi nas entrevistas."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793733346957-0569bd.png",
@@ -70,19 +73,18 @@
           "id": "decisoes-chave",
           "title": "Decisões-chave",
           "paragraphs": [
-            "Trocar a tese de CRM por hub de anúncios. Foi a decisão mais difícil, porque a diretoria já tinha uma visão de produto. Levei o mapa da jornada com os tempos medidos e mostrei que estoque e contatos eram o que as pessoas pediam, mas os anúncios eram onde o tempo se perdia. A direção mudou e o CRM desceu na prioridade.",
-            "Priorizar por tempo recuperado. Entraram três frentes: o hub para publicar e editar em vários portais de uma vez, o cadastro com dados puxados pela placa e a consulta automática a bases públicas de dados e restrições do veículo.",
-            "Tratar custo variável como decisão de preço. A consulta por placa custa cerca de R$ 0,25 e as fotos ocupam armazenamento. Os dois crescem com o uso, então entraram na conta desde o início como insumo para a mensalidade.",
-            "Montar a plataforma em módulos sobre a infraestrutura que a empresa já operava. Isso reduz o custo de licenças e deixa a concessionária começar por um módulo só."
+            "A decisão mais difícil foi mudar o centro do produto. A diretoria já tinha uma visão clara de CRM, e eu precisava mostrar que ela continuava válida, mas que outra função traria resultado mais rápido para a concessionária. Apresentei o mapa da jornada com os tempos medidos e propus manter o CRM, com o hub de anúncios como função principal. A proposta foi aceita, e estoque e contatos passaram a apoiar esse fluxo.",
+            "Com o centro definido, escolhi as frentes pelo tempo que cada uma devolvia à equipe. Entraram o hub para publicar e editar anúncios em vários portais de uma vez, o cadastro com os dados do veículo puxados pela placa e a consulta automática a bases públicas de dados e restrições. Todas foram desenhadas para funcionar sem treinamento, seguindo a regra definida no início.",
+            "Também tratei os custos variáveis como parte da decisão de preço. Cada consulta por veículo custa cerca de R$ 1,00, e as fotos que a concessionária tira todos os dias ocupam armazenamento. Como os dois crescem junto com o uso, entraram na conta desde o início, já que vão definir a mensalidade mínima que o produto pode cobrar."
           ]
         },
         {
           "id": "o-que-foi-entregue",
           "title": "O que foi entregue",
           "paragraphs": [
-            "Um protótipo navegável da plataforma no Figma, testado com 6 usuários. O teste mudou o cadastro: o formulário enxuto ainda era lento, então passamos a puxar os dados pela placa, com a pessoa revisando em vez de digitar.",
-            "O resultado no teste: de 20 para 5 minutos para cadastrar e anunciar um veículo.",
-            "A documentação de fluxos e regras para o time de desenvolvimento orçar e construir, e para suporte e onboarding."
+            "Construí no Figma um protótipo navegável da plataforma e o testei com seis usuários das concessionárias.",
+            "O teste mudou o cadastro. Eu tinha desenhado um formulário enxuto, mas, para quem faz isso várias vezes por semana, ele ainda era lento. A solução era puxar os dados do veículo automaticamente a partir da placa, e a pessoa passaria a revisar as informações em vez de digitá-las. Antes de mudar o fluxo, validei a viabilidade técnica com o Serpro, o time de desenvolvimento e o contratante. Como o custo de R$ 1,00 por consulta já estava previsto na conta, a decisão foi tomada rápido. Com o novo fluxo, o tempo para cadastrar e anunciar um veículo caiu de 20 para 5 minutos.",
+            "Como o desenvolvimento ficaria com o time técnico, meu papel foi preparar o contratante para decidir. Entreguei o mapa da jornada com os tempos medidos, o protótipo validado e o custo das consultas por veículo, junto com a documentação dos fluxos e das regras de negócio. Esse material serve para o time de desenvolvimento orçar e construir, e também como base para o suporte e o onboarding de novas concessionárias."
           ],
           "image": {
             "src": "/images/uploads/concessionarias-1793733385677-059f99.png",
@@ -93,16 +95,17 @@
           "id": "proximos-passos",
           "title": "Próximos passos",
           "paragraphs": [
-            "Com o orçamento do time de desenvolvimento, fechar a mensalidade mínima: custo de construção, custo por cliente (consultas e armazenamento) e margem.",
-            "No piloto, medir o sucesso pelo tempo médio do cadastro à publicação, pela % de anúncios publicados pelo hub e pelo uso semanal por vendedor. Como guardrail, acompanhar o custo de consultas e armazenamento por concessionária no mês."
+            "O próximo passo é o orçamento do time de desenvolvimento. Com ele, o contratante consegue somar o custo de construção ao custo de cada cliente, com consultas e armazenamento, e definir a mensalidade mínima que mantém a margem.",
+            "Para um eventual piloto, defini como medir se o produto funciona na rotina real de uma concessionária. Os indicadores principais são o tempo médio entre o cadastro e a publicação, a porcentagem de anúncios publicados pelo hub e o uso semanal por vendedor. Como guardrail, o custo de consultas e armazenamento por concessionária precisa ser acompanhado todo mês, para que o aumento de uso não consuma a margem."
           ]
         },
         {
           "id": "aprendizados",
           "title": "Aprendizados",
           "paragraphs": [
-            "Funcionalidade pedida não é dor medida. Se eu tivesse priorizado pelo que foi pedido, teria construído um CRM de que ninguém precisava.",
-            "Hoje eu faria o protótipo em código, com IA. Chegaria mais rápido, testaria as decisões contra a realidade técnica e daria ao time uma base mais concreta para orçar."
+            "O principal aprendizado veio do campo. Se eu tivesse priorizado pela lista de pedidos, teria entregue um CRM bem resolvido, mas que não atacava o maior problema da concessionária. Medir o tempo de cada etapa foi o que me deu argumento para propor a mudança à diretoria.",
+            "Também aprendi a colocar o custo na conversa desde o começo. Se o valor da consulta por placa tivesse aparecido só depois do escopo fechado, a melhor solução encontrada no teste poderia ter ficado inviável.",
+            "Se fizesse o projeto hoje, construiria o protótipo em código, com apoio de IA, em vez de usar o Figma. Chegaria mais rápido ao mesmo resultado, testaria as decisões de interface contra a realidade técnica e entregaria ao time de desenvolvimento uma base mais concreta para orçar."
           ]
         }
       ]
