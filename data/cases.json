@@ -116,12 +116,14 @@
       "slug": "hora-extra",
       "featured": true,
       "meta": "Operações · Automação de processo",
-      "title": "Mais eficiência, menos hora extra.",
-      "summary": "Um processo manual que consumia horas extras toda semana virou uma rotina de uma pessoa só, sem novo fornecedor e sem custo de licença.",
+      "title": "Leilões · O fornecedor não quis resolver. Resolvi em uma semana.",
+      "summary": "Toda semana, três pessoas faziam hora extra para enviar à mão cerca de 250 e-mails com dados de pagamento. Construí uma automação em Python que uma pessoa opera em minutos e que eliminou cerca de 470 horas extras por ano.",
+      "seoTitle": "Product Manager · Automação de pós-venda em leilões",
+      "seoDescription": "Automação em Python que eliminou cerca de 470 horas extras por ano no pós-venda de uma empresa de leilões, em uso por toda a equipe desde 2023.",
       "bullets": [
-        "Identifiquei a causa do problema no fluxo, não no esforço da equipe: um processo manual sem suporte do sistema contratado",
-        "Escolhi construir com as ferramentas que a empresa já tinha, no lugar de esperar o fornecedor ou contratar outro software",
-        "Zerei as horas extras do processo e gerei economia de mais de R$ 14 mil por ano, com a rotina documentada e transferida para o time"
+        "Executei a rotina de envio no lugar de um colega e mapeei com a equipe onde o tempo e os erros se concentravam",
+        "Comparei três caminhos por custo e prazo e conquistei o aval da empresa para construir internamente",
+        "Eliminei cerca de 470 horas extras por ano com uma automação usada por toda a equipe desde 2023"
       ],
       "coverEmbed": "/motion/disparador-motion.html?embed",
       "gallery": [
@@ -138,15 +140,15 @@
           "alt": ""
         }
       ],
-      "intro": "Toda semana, três pessoas ficavam além do horário enviando e-mails um a um, com os dados pessoais de cada comprador. O sistema administrativo contratado não automatizava isso, e o fornecedor não tinha interesse em desenvolver.\n\nTratei como problema de negócio, não como reclamação de rotina: um custo que se repetia todo mês, com prazo para parar de acontecer. A meta era eliminar o gargalo com o menor investimento possível e deixar o time operando sozinho, sem depender de quem construiu.",
+      "intro": "Encontrei este problema cobrindo as férias de um colega do pós-venda. A rotina não era minha, mas o custo dela aparecia na folha toda semana.",
       "sections": [
         {
           "id": "visao-geral",
           "title": "Visão geral",
           "paragraphs": [
-            "Depois de cada venda, o comprador precisava receber um e-mail com os próprios dados. O envio era manual, mensagem por mensagem, e ocupava no mínimo três pessoas toda semana, sempre fora do horário.",
-            "O custo não estava só na folha. Estava também na qualidade do envio, porque dado pessoal digitado às pressas no fim do expediente erra, e esse erro chega ao cliente. E estava na equipe, que entrava na semana seguinte já atrasada.",
-            "A empresa tinha três caminhos: esperar o fornecedor mudar de ideia, contratar um SaaS para resolver um problema específico ou construir internamente. Escolhi o terceiro e entreguei a rotina funcionando com as ferramentas que a empresa já pagava. As horas extras do processo foram a zero, o que devolveu à empresa mais de R$ 14 mil por ano só no adicional de hora extra."
+            "Encontrei este problema em 2023, quando precisei cobrir as férias de um colega da equipe de pós-venda, uma rotina que não fazia parte do meu trabalho como PM. Toda semana, a equipe enviava cerca de 250 e-mails individuais para os compradores, cada um com os dados de pagamento e o valor daquela compra. O sistema da empresa não fazia esse envio automaticamente, então tudo era feito à mão, e a rotina estendia o expediente de três pessoas em pelo menos três horas por semana.",
+            "Além da hora extra, o processo manual trazia risco. Um documento enviado para a pessoa errada expunha dados pessoais, e houve reclamações de compradores que não receberam o documento para pagar. Como o fornecedor do sistema não se dispôs a desenvolver a solução, propus construir internamente.",
+            "Construí uma automação em Python e treinei a equipe para operá-la. A rotina está em uso desde 2023. Hoje uma pessoa faz o envio em minutos, dentro do expediente, e as horas extras desse processo foram a zero, cerca de 470 horas por ano."
           ],
           "image": {
             "src": "/images/uploads/hora-extra-1793817681406-52b8cd.png",
@@ -157,9 +159,9 @@
           "id": "contexto-do-negocio",
           "title": "Contexto do negócio",
           "paragraphs": [
-            "Descobri o tamanho do problema cobrindo a função de um colega em licença. Executei a tarefa eu mesmo e foi aí que o custo deixou de ser um número no relatório e virou coisa concreta: o tempo que leva, o ponto da noite em que a atenção cai e o tipo de erro que aparece quando cai.",
-            "A restrição principal não era técnica, era de fornecedor. O sistema administrativo é contratado, não tem esse recurso, e quem o vende não demonstrou interesse em construí-lo. Esperar não era um plano, era uma aposta no interesse de outra empresa. Qualquer solução teria que nascer fora do sistema principal e continuar funcionando sem depender de ninguém de fora.",
-            "Também era um problema pequeno demais para justificar projeto grande. Rotina de pós-venda não concorre com roadmap de produto por atenção de diretoria. Ou cabia no que a empresa já tinha, ou não aconteceria."
+            "A empresa, do mercado de leilões, usava um sistema SaaS para a gestão administrativa. Ele dava conta da operação, mas não enviava e-mails individualizados, e cada comprador precisava receber o próprio documento de pagamento, com o valor da sua compra. Esses envios aconteciam uma ou duas vezes por semana.",
+            "Pedimos ao fornecedor que desenvolvesse esse recurso, mas ele não se mostrou disposto. Isso definiu a principal restrição do projeto, porque qualquer solução teria que funcionar fora do sistema principal e continuar de pé sem depender de alguém de fora.",
+            "O problema também era pequeno demais para disputar espaço no roadmap do produto. Por isso, a solução precisava caber nas ferramentas que a empresa já tinha, sem novo fornecedor nem custo de licença. Como os e-mails levavam dados pessoais e de pagamento, o envio também precisava continuar saindo pelo canal oficial da empresa."
           ],
           "image": {
             "src": "/images/uploads/hora-extra-1793817706553-f9c2ec.png",
@@ -170,18 +172,19 @@
           "id": "pesquisa-e-descoberta",
           "title": "Pesquisa e descoberta",
           "paragraphs": [
-            "Mapeei o fluxo inteiro com quem executa: de onde saem os registros, o que é consultado, o que é digitado à mão e o que precisa ser conferido antes de enviar.",
-            "O mapa mostrou onde estava o trabalho de verdade. Ninguém gastava tempo decidindo o que enviar, porque a regra era sempre a mesma. O tempo ia na montagem de cada mensagem e no envio um a um. Processo com regra fixa e dado que já existe no sistema é candidato óbvio a automação, e era isso que eu precisava confirmar antes de propor qualquer coisa.",
-            "A conversa com o time também antecipou o risco maior. Automação que só uma pessoa sabe operar não resolve nada: troca a dependência do fornecedor pela dependência de um colaborador."
+            "Como eu estava cobrindo as férias do colega, executei a rotina eu mesmo nesse período. Isso me mostrou na prática quanto tempo o envio levava e em que momento da noite a atenção começava a cair, que era justamente quando os erros apareciam.",
+            "Depois, mapeei o fluxo inteiro com a equipe que fazia os envios. Levantei de onde saíam os dados de cada comprador, o que era copiado à mão, o que precisava ser conferido antes de enviar e em que ponto o documento de um comprador podia acabar indo para outro.",
+            "O mapa mostrou que ninguém gastava tempo decidindo o que enviar, porque a regra era sempre a mesma. O tempo ia na montagem de cada e-mail e no envio um por um. Como a regra era fixa e os dados já existiam no sistema, o processo era um bom candidato à automação.",
+            "As conversas com a equipe também mostraram um risco. Se a automação dependesse de mim para funcionar, o problema só mudaria de lugar, e a empresa passaria a depender de uma pessoa em vez de um fornecedor. Por isso, coloquei a adoção pela equipe no escopo desde o início."
           ]
         },
         {
           "id": "decisoes-chave",
           "title": "Decisões-chave",
           "paragraphs": [
-            "Comparei os três caminhos pelo que cada um custava e por quanto tempo deixava o problema de pé. Esperar o fornecedor tinha custo zero e prazo indefinido, o que na prática significa manter a hora extra rodando. SaaS resolvia rápido, mas trazia licença mensal e mais um fornecedor para administrar, por causa de uma tarefa só. Construir internamente custava tempo uma vez e nada depois.",
-            "Optei por construir com o que a empresa já tinha. Defini as regras de montagem de cada e-mail, os dados que seriam exportados do sistema e o critério de pronto, e desenvolvi uma planilha automatizada em VBScript. Ela lê a exportação, preenche cada mensagem e dispara todos os envios de uma vez.",
-            "Coloquei adoção dentro do escopo em vez de deixar para depois. A entrega incluiu guia passo a passo e treinamento com o time, porque a solução só valeria alguma coisa se continuasse funcionando sem mim."
+            "Comparei três caminhos pelo custo e pelo tempo que cada um deixava o problema de pé. Esperar o fornecedor não custava nada, mas não tinha prazo, o que na prática mantinha a hora extra rodando. Contratar um SaaS resolveria rápido, mas traria uma licença mensal e mais um fornecedor para administrar por causa de uma única tarefa. Construir internamente custaria tempo uma vez e nada depois.",
+            "Escolhi construir e levei a proposta à empresa com o tamanho do problema em horas extras, o risco de envio errado e o custo de cada alternativa. Com o aval, defini as regras de montagem de cada e-mail, quais dados seriam exportados do sistema e o critério para considerar o envio pronto.",
+            "A segurança dos dados pesou na escolha da tecnologia. Optei por uma automação em Python que roda dentro da empresa, com os arquivos armazenados localmente. Para o envio, configurei as chaves de API no Google Workspace da empresa, e os e-mails passaram a sair do canal oficial. Assim, os dados pessoais e de pagamento não passam por nenhum serviço além dos que a empresa já usava."
           ],
           "image": {
             "src": "/images/uploads/hora-extra-1793817724128-2f4e91.png",
@@ -192,10 +195,10 @@
           "id": "o-que-foi-entregue",
           "title": "O que foi entregue",
           "paragraphs": [
-            "Um processo que ocupava três pessoas fora do horário passou a ser executado por uma, dentro do expediente. As horas extras dessa rotina foram a zero, uma economia de mais de R$ 14 mil por ano contando apenas o adicional de hora extra, sem somar transporte, alimentação e os demais custos que acompanham trabalho fora do expediente.",
-            "Cálculo: três colaboradores com salário de dois salários mínimos de 2024 (R$ 1.412), divisor de 220 horas e adicional de 50% sobre a hora normal.",
-            "O comprador passou a receber as informações mais rápido, e o envio automatizado tirou do caminho a digitação de dado pessoal no fim do expediente, que era onde o erro aparecia.",
-            "A rotina ficou com o time, documentada e treinada. Ninguém precisa chamar quem construiu para rodar."
+            "Construí a automação em uma semana. A implantação levou mais duas, porque os envios aconteciam só uma ou duas vezes por semana, e eu acompanhei a equipe em cada um deles até a rotina rodar sem mim. Junto com o treinamento, deixei um guia passo a passo para quem fosse operar.",
+            "Com isso, as horas extras desse processo foram a zero. A conta considera três pessoas, três horas por semana e 52 semanas, o que soma cerca de 470 horas por ano.",
+            "O envio automático também reduziu os erros. Como cada documento passou a ser montado a partir dos dados do próprio comprador, diminuíram o risco de mandar o documento de uma pessoa para outra e as reclamações de quem não recebia o documento para pagar.",
+            "Toda a equipe adotou a rotina, que hoje é operada por uma pessoa dentro do expediente."
           ],
           "image": {
             "src": "/images/uploads/hora-extra-1793817731966-b600da.png",
@@ -206,9 +209,9 @@
           "id": "aprendizados",
           "title": "Aprendizados",
           "paragraphs": [
-            "Solução boa é a que cabe no problema. Esse não merecia fornecedor novo nem projeto de três meses, e tratar como se merecesse teria custado mais que a hora extra que ele gerava.",
-            "Processo repetitivo tem preço, e o preço não aparece no orçamento com o nome certo. Ele aparece como hora extra, atraso e retrabalho. Boa parte do meu trabalho foi dar nome e valor a um custo que todo mundo via e ninguém somava.",
-            "Cobrir a função foi o que destravou tudo. Nenhuma entrevista teria me dado o que executar a tarefa me deu. Quando dá para fazer o trabalho da pessoa por um tempo, vale mais que qualquer pesquisa."
+            "Cobrir a função do colega foi o que me fez enxergar o problema. Eu só entendi o tamanho do custo e o momento em que os erros apareciam quando fiz a rotina eu mesmo.",
+            "Também aprendi a dar número a um custo que todo mundo via e ninguém somava. A hora extra aparecia na folha, mas ninguém tinha ligado esse gasto a uma rotina específica, e foi essa conta que tornou a proposta fácil de aprovar.",
+            "Por fim, aprendi a dimensionar a solução pelo tamanho do problema. Uma semana de construção resolveu o que um fornecedor novo ou um projeto longo teriam resolvido com mais custo e mais tempo."
           ]
         }
       ]
